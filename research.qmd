@@ -1,0 +1,51 @@
+---
+title: "Our Research"
+toc: false
+---
+
+## How habits form—and stick
+
+What makes an everyday action become something we do almost
+without thinking? We study how repeated experiences, familiar
+situations, and everyday cues help habits develop. We’re
+especially interested in how habits support lasting changes—and
+why the process differs from person to person.
+
+Explore:
+[How habitual is everyday life?](https://doi.org/10.1080/08870446.2025.2561149){target="_blank"}
+· [Modeling physical activity habits](https://doi.org/10.1249/JES.0000000000000340){target="_blank"}
+
+## Motivation in everyday life
+
+Motivation changes throughout the day. Brief phone surveys help
+us capture people’s feelings, surroundings, and behavior as they
+happen. By following these patterns over time, we investigate
+what helps someone act on their intentions—and what gets in
+the way.
+
+Explore:
+[Everyday surroundings, habits, and movement](https://pubmed.ncbi.nlm.nih.gov/33502088/){target="_blank"}
+· [Do we rely more on habits when sleepy?](https://doi.org/10.1111/jsr.14421){target="_blank"}
+
+## Support that fits the person and the moment
+
+Making a plan is one thing; following through is another.
+We develop and test approaches that help people put plans into
+practice, from consistent reminders and cues to digital support.
+This work informs just-in-time adaptive interventions: support
+that adjusts to a person’s changing needs and circumstances.
+
+Explore:
+[Action plans, habits, and physical activity](https://pubmed.ncbi.nlm.nih.gov/37545087/){target="_blank"}
+· [Digital approaches to increasing physical activity](https://doi.org/10.1186/s12966-024-01694-4){target="_blank"}
+
+## Moving for mental health
+
+We investigate how physical activity can support mental
+health—and how to make being active more achievable and
+enjoyable. Our research examines both the benefits of movement
+and the everyday experiences that help people keep participating.
+
+Explore:
+[Exercise, depression, and anxiety](https://doi.org/10.1136/bjsports-2025-110301){target="_blank"}
+· [Physical activity and mental health: More than a prescription](https://doi.org/10.1016/j.mhpa.2017.10.004){target="_blank"}
