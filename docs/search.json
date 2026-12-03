@@ -1,66 +1,24 @@
 [
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Our Research",
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
     "section": "",
-    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
+    "text": "Explore public research projects, study materials, and available data and analysis code through Amanda Rebar’s Open Science Framework profile.\nBrowse our OSF projects →"
   },
   {
-    "objectID": "research.html#how-habits-formand-stick",
-    "href": "research.html#how-habits-formand-stick",
-    "title": "Our Research",
+    "objectID": "resources.html#our-open-science-projects",
+    "href": "resources.html#our-open-science-projects",
+    "title": "Resources",
     "section": "",
-    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
+    "text": "Explore public research projects, study materials, and available data and analysis code through Amanda Rebar’s Open Science Framework profile.\nBrowse our OSF projects →"
   },
   {
-    "objectID": "research.html#motivation-in-everyday-life",
-    "href": "research.html#motivation-in-everyday-life",
-    "title": "Our Research",
-    "section": "Motivation in everyday life",
-    "text": "Motivation in everyday life\nMotivation changes throughout the day. Brief phone surveys help us capture people’s feelings, surroundings, and behavior as they happen. By following these patterns over time, we investigate what helps someone act on their intentions—and what gets in the way.\nExplore: Everyday surroundings, habits, and movement · Do we rely more on habits when sleepy?"
-  },
-  {
-    "objectID": "research.html#support-that-fits-the-person-and-the-moment",
-    "href": "research.html#support-that-fits-the-person-and-the-moment",
-    "title": "Our Research",
-    "section": "Support that fits the person and the moment",
-    "text": "Support that fits the person and the moment\nMaking a plan is one thing; following through is another. We develop and test approaches that help people put plans into practice, from consistent reminders and cues to digital support. This work informs just-in-time adaptive interventions: support that adjusts to a person’s changing needs and circumstances.\nExplore: Action plans, habits, and physical activity · Digital approaches to increasing physical activity"
-  },
-  {
-    "objectID": "research.html#moving-for-mental-health",
-    "href": "research.html#moving-for-mental-health",
-    "title": "Our Research",
-    "section": "Moving for mental health",
-    "text": "Moving for mental health\nWe investigate how physical activity can support mental health—and how to make being active more achievable and enjoyable. Our research examines both the benefits of movement and the everyday experiences that help people keep participating.\nExplore: Exercise, depression, and anxiety · Physical activity and mental health: More than a prescription"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Motivation of Health Behaviors Lab",
-    "section": "",
-    "text": "We study how motivation, habits, and everyday experiences shape physical activity and other health behaviors.\nBased in the Department of Health Promotion, Education, and Behavior at the University of South Carolina’s Arnold School of Public Health."
-  },
-  {
-    "objectID": "index.html#our-research",
-    "href": "index.html#our-research",
-    "title": "Motivation of Health Behaviors Lab",
-    "section": "Our Research",
-    "text": "Our Research\nWhy do we follow through on some plans while others slip away? We study how motivation, habits, feelings, and everyday surroundings shape behaviors such as physical activity, smoking, hydration, food and drink consumption, and screen time.\nUsing brief phone surveys throughout the day—called ecological momentary assessment (EMA)—we explore how motivation and behavior change from moment to moment. We use these insights to develop and test ways to build helpful habits and support behavior change, including just-in-time adaptive interventions that offer personalized support when it’s most needed.\nWe also collaborate and consult on study design, EMA, analysis of changes over time, and behavior change interventions—helping teams turn research questions into practical studies and meaningful findings."
-  },
-  {
-    "objectID": "index.html#our-team",
-    "href": "index.html#our-team",
-    "title": "Motivation of Health Behaviors Lab",
-    "section": "Our Team",
-    "text": "Our Team\nInterested in learning more, joining the lab or collaborating? Contact Amanda Rebar."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "objectID": "resources.html#tools-for-research",
+    "href": "resources.html#tools-for-research",
+    "title": "Resources",
+    "section": "Tools for Research",
+    "text": "Tools for Research\nTools for organizing research, managing and analyzing data, developing interventions, and sharing findings.\n\nEntropic Health: Adaptive Interventions\nEntropic Health provides tools for developing just-in-time adaptive interventions—personalized support that responds to people’s changing needs and circumstances.\nThe platform connects real-time surveys and contextual information with researcher-defined decision rules to help determine when and how to deliver support.\nExplore Entropic Health →\n\n\nOpen Science Framework: Research Organization and Sharing\nOSF helps researchers organize and share study materials, data, and analysis code. It also supports preregistration: documenting research questions and analysis plans before examining the results.\nExplore OSF →\n\n\nR: Data Management and Analysis\nR is a free programming language for cleaning, organizing, analyzing, and visualizing data. Saving these steps as code helps make analyses transparent, repeatable, and easier to update.\nExplore R →\n\n\nRStudio: A Workspace for Data Analysis\nRStudio provides a workspace for using R, bringing together code, data, plots, and project files. We use it to develop analysis scripts, manage research workflows, and create reports and websites with Quarto.\nGet RStudio Desktop →\n\n\nZotero: Reference and Citation Management\nZotero helps collect and organize publications, store and annotate PDFs, and share reading libraries with collaborators. It also inserts citations and generates reference lists in documents.\nExplore Zotero →"
   },
   {
     "objectID": "media.html",
@@ -110,5 +68,131 @@
     "title": "Media",
     "section": "Media inquiries",
     "text": "Media inquiries\nInterested in discussing habits, motivation, or health behavior change?\nEmail Amanda Rebar."
+  },
+  {
+    "objectID": "current-projects.html",
+    "href": "current-projects.html",
+    "title": "Current Projects",
+    "section": "",
+    "text": "Recruitment planned for Fall 2027\nHow do pain, feelings, and daily experiences shape tobacco use—and the desire to cut back or quit? We’re partnering with the Dorn Institute and Columbia VA Health Care System to explore these connections among Veterans living with chronic pain.\nParticipants will complete brief smartphone surveys over three weeks, sharing their experiences as they happen. We’ll also learn how well this approach fits Veterans’ daily lives. Our goal is to inform future support for managing pain and changing tobacco use.\nCollaborators: Désirée Vidaña-Pérez, Jim Thrasher, and Zach Burzee (PhD student).\nPartners: Dorn Institute and Columbia VA Health Care System\nSupported by: USC ClinTrusc\nQuestions? Contact Ariana Tinker-Rahman or call 803-776-4000 ext. 53697."
+  },
+  {
+    "objectID": "current-projects.html#supporting-veterans-by-understanding-contexts-around-pain",
+    "href": "current-projects.html#supporting-veterans-by-understanding-contexts-around-pain",
+    "title": "Current Projects",
+    "section": "",
+    "text": "Recruitment planned for Fall 2027\nHow do pain, feelings, and daily experiences shape tobacco use—and the desire to cut back or quit? We’re partnering with the Dorn Institute and Columbia VA Health Care System to explore these connections among Veterans living with chronic pain.\nParticipants will complete brief smartphone surveys over three weeks, sharing their experiences as they happen. We’ll also learn how well this approach fits Veterans’ daily lives. Our goal is to inform future support for managing pain and changing tobacco use.\nCollaborators: Désirée Vidaña-Pérez, Jim Thrasher, and Zach Burzee (PhD student).\nPartners: Dorn Institute and Columbia VA Health Care System\nSupported by: USC ClinTrusc\nQuestions? Contact Ariana Tinker-Rahman or call 803-776-4000 ext. 53697."
+  },
+  {
+    "objectID": "current-projects.html#supporting-people-at-the-right-moment-adaptive-help-for-smoking-urges",
+    "href": "current-projects.html#supporting-people-at-the-right-moment-adaptive-help-for-smoking-urges",
+    "title": "Current Projects",
+    "section": "Supporting People at the Right Moment: Adaptive Help for Smoking Urges",
+    "text": "Supporting People at the Right Moment: Adaptive Help for Smoking Urges\nWhat makes a cigarette harder to resist at one moment than another? We’re studying how stress, feelings, surroundings, and daily routines shape smoking urges among people who smoke ten or fewer cigarettes a day.\nUsing brief smartphone surveys, we’re developing algorithms to predict moments when someone may smoke—and when they may be most receptive to support. We’ll test whether a system that learns from each person’s experiences can deliver brief mindfulness strategies at more helpful times.\nThis just-in-time adaptive intervention aims to help people manage urges and pass up cigarettes, while improving our understanding of how to personalize support in everyday life.\nCollaborators: Désirée Vidaña-Pérez and Jim Thrasher.\nSupported by: University of South Carolina ASPIRE program"
+  },
+  {
+    "objectID": "current-projects.html#what-shapes-what-we-drink",
+    "href": "current-projects.html#what-shapes-what-we-drink",
+    "title": "Current Projects",
+    "section": "What Shapes What We Drink?",
+    "text": "What Shapes What We Drink?\nStudy planned for 2027\nWhat prompts someone to reach for water or an energy drink? We’re developing a study using brief phone surveys to understand how feelings, habits, and everyday situations shape drinking choices as they happen.\nWatch this space—more to come!"
+  },
+  {
+    "objectID": "current-projects.html#music-motivation-and-movement",
+    "href": "current-projects.html#music-motivation-and-movement",
+    "title": "Current Projects",
+    "section": "Music, Motivation, and Movement",
+    "text": "Music, Motivation, and Movement\nStudy in development\nCan music help people feel more motivated to move—and manage how they feel along the way? We’re developing research on music, emotion regulation, and physical activity among people taking GLP-1 medications.\nThis collaboration brings together Andrew (Andy) Danso Adu at the University of Jyväskylä, Finland, and Jasmin Hutchinson at Springfield College.\nWatch this space—more to come!"
+  },
+  {
+    "objectID": "current-projects.html#open-to-move",
+    "href": "current-projects.html#open-to-move",
+    "title": "Current Projects",
+    "section": "Open to Move",
+    "text": "Open to Move\nFinding enjoyable, sustainable ways to be active can take exploration. We’re collaborating on Open to Move, a study examining approaches to physical activity goal setting.\nLed by Christian Swann at Southern Cross University, the program combines individual online support with an app to help participants explore movement and track their experiences.\nExplore Open to Move →"
+  },
+  {
+    "objectID": "current-projects.html#paces-turning-plans-into-lasting-activity",
+    "href": "current-projects.html#paces-turning-plans-into-lasting-activity",
+    "title": "Current Projects",
+    "section": "PACES: Turning Plans into Lasting Activity",
+    "text": "PACES: Turning Plans into Lasting Activity\nData collection starting soon\nCan finding a plan that works—and repeating it in familiar situations—help physical activity become a habit? PACES explores how different approaches to planning may support activity, habit formation, and memory and thinking in older adults.\nThe study combines activity tracking, brief phone-based assessments, and weekly planning activities to understand what helps people follow through over time.\nLed by: Jaclyn Maher at the University of North Carolina Greensboro.\nVisit the Physical Activity and Lifetime Wellness Lab →"
+  },
+  {
+    "objectID": "current-projects.html#understanding-everyday-water-use",
+    "href": "current-projects.html#understanding-everyday-water-use",
+    "title": "Current Projects",
+    "section": "Understanding Everyday Water Use",
+    "text": "Understanding Everyday Water Use\nHow much water do our everyday routines use—and what helps those routines change? Our UK water-use collaboration explores how habits and daily circumstances shape water use, including showering, to inform practical ways to conserve water.\nWe’re working with Benjamin Gardner and colleagues at the University of Surrey.\nWater Efficiency ARC Lab · Habit Application and Theory Group (HabitAT)"
+  },
+  {
+    "objectID": "current-projects.html#quick-reactions-enjoyment-and-the-motivation-to-move",
+    "href": "current-projects.html#quick-reactions-enjoyment-and-the-motivation-to-move",
+    "title": "Current Projects",
+    "section": "Quick Reactions, Enjoyment, and the Motivation to Move",
+    "text": "Quick Reactions, Enjoyment, and the Motivation to Move\nOur motivation to be active involves more than deliberate plans. Quick, automatic reactions and expectations about how enjoyable activity will feel may also play a role.\nWe’re using brief reaction-time tasks, called implicit association tests, alongside surveys throughout the day to explore how these processes relate to momentary motivation for physical activity.\nCollaborator: Genevieve Dunton at the University of Southern California.\nVisit the REACH Lab →"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Motivation of Health Behaviors Lab",
+    "section": "",
+    "text": "We study how motivation, habits, and everyday experiences shape physical activity and other health behaviors.\nBased in the Department of Health Promotion, Education, and Behavior at the University of South Carolina’s Arnold School of Public Health."
+  },
+  {
+    "objectID": "index.html#our-research",
+    "href": "index.html#our-research",
+    "title": "Motivation of Health Behaviors Lab",
+    "section": "Our Research",
+    "text": "Our Research\nWhy do we follow through on some plans while others slip away? We study how motivation, habits, feelings, and everyday surroundings shape behaviors such as physical activity, smoking, hydration, food and drink consumption, and screen time.\nUsing brief phone surveys throughout the day—called ecological momentary assessment (EMA)—we explore how motivation and behavior change from moment to moment. We use these insights to develop and test ways to build helpful habits and support behavior change, including just-in-time adaptive interventions that offer personalized support when it’s most needed.\nWe also collaborate and consult on study design, EMA, analysis of changes over time, and behavior change interventions—helping teams turn research questions into practical studies and meaningful findings."
+  },
+  {
+    "objectID": "index.html#our-team",
+    "href": "index.html#our-team",
+    "title": "Motivation of Health Behaviors Lab",
+    "section": "Our Team",
+    "text": "Our Team\nInterested in learning more, joining the lab or collaborating? Contact Amanda Rebar."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Our Research",
+    "section": "",
+    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
+  },
+  {
+    "objectID": "research.html#how-habits-formand-stick",
+    "href": "research.html#how-habits-formand-stick",
+    "title": "Our Research",
+    "section": "",
+    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
+  },
+  {
+    "objectID": "research.html#motivation-in-everyday-life",
+    "href": "research.html#motivation-in-everyday-life",
+    "title": "Our Research",
+    "section": "Motivation in everyday life",
+    "text": "Motivation in everyday life\nMotivation changes throughout the day. Brief phone surveys help us capture people’s feelings, surroundings, and behavior as they happen. By following these patterns over time, we investigate what helps someone act on their intentions—and what gets in the way.\nExplore: Everyday surroundings, habits, and movement · Do we rely more on habits when sleepy?"
+  },
+  {
+    "objectID": "research.html#support-that-fits-the-person-and-the-moment",
+    "href": "research.html#support-that-fits-the-person-and-the-moment",
+    "title": "Our Research",
+    "section": "Support that fits the person and the moment",
+    "text": "Support that fits the person and the moment\nMaking a plan is one thing; following through is another. We develop and test approaches that help people put plans into practice, from consistent reminders and cues to digital support. This work informs just-in-time adaptive interventions: support that adjusts to a person’s changing needs and circumstances.\nExplore: Action plans, habits, and physical activity · Digital approaches to increasing physical activity"
+  },
+  {
+    "objectID": "research.html#moving-for-mental-health",
+    "href": "research.html#moving-for-mental-health",
+    "title": "Our Research",
+    "section": "Moving for mental health",
+    "text": "Moving for mental health\nWe investigate how physical activity can support mental health—and how to make being active more achievable and enjoyable. Our research examines both the benefits of movement and the everyday experiences that help people keep participating.\nExplore: Exercise, depression, and anxiety · Physical activity and mental health: More than a prescription"
   }
 ]

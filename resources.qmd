@@ -1,0 +1,65 @@
+---
+title: "Resources"
+toc: false
+---
+
+## Our Open Science Projects
+
+Explore public research projects, study materials,
+and available data and analysis code through
+Amanda Rebar’s Open Science Framework profile.
+
+[Browse our OSF projects →](https://osf.io/amxvy/){target="_blank"}
+
+## Tools for Research
+
+Tools for organizing research, managing and analyzing
+data, developing interventions, and sharing findings.
+
+### Entropic Health: Adaptive Interventions
+
+Entropic Health provides tools for developing just-in-time
+adaptive interventions—personalized support that responds
+to people’s changing needs and circumstances.
+
+The platform connects real-time surveys and contextual
+information with researcher-defined decision rules to
+help determine when and how to deliver support.
+
+[Explore Entropic Health →](https://www.entropichealth.org/){target="_blank"}
+
+### Open Science Framework: Research Organization and Sharing
+
+OSF helps researchers organize and share study materials,
+data, and analysis code. It also supports preregistration:
+documenting research questions and analysis plans
+before examining the results.
+
+[Explore OSF →](https://osf.io/){target="_blank"}
+
+### R: Data Management and Analysis
+
+R is a free programming language for cleaning, organizing,
+analyzing, and visualizing data. Saving these steps as
+code helps make analyses transparent, repeatable,
+and easier to update.
+
+[Explore R →](https://www.r-project.org/){target="_blank"}
+
+### RStudio: A Workspace for Data Analysis
+
+RStudio provides a workspace for using R, bringing together
+code, data, plots, and project files. We use it to develop
+analysis scripts, manage research workflows, and create
+reports and websites with Quarto.
+
+[Get RStudio Desktop →](https://posit.co/download/rstudio-desktop/){target="_blank"}
+
+### Zotero: Reference and Citation Management
+
+Zotero helps collect and organize publications, store
+and annotate PDFs, and share reading libraries with
+collaborators. It also inserts citations and generates
+reference lists in documents.
+
+[Explore Zotero →](https://www.zotero.org/){target="_blank"}

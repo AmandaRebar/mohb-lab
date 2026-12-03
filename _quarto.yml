@@ -18,8 +18,8 @@ website:
         text: Our Team
       - href: research.qmd
         text: Our Research
-      - href: publications.qmd
-        text: Publications
+      - href: current-projects.qmd
+        text: Current Projects
       - href: media.qmd
         text: Media
       - href: resources.qmd
