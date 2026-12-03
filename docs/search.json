@@ -1,73 +1,94 @@
 [
   {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
+    "objectID": "team.html",
+    "href": "team.html",
+    "title": "Our Team",
     "section": "",
-    "text": "Explore public research projects, study materials, and available data and analysis code through Amanda Rebar’s Open Science Framework profile.\nBrowse our OSF projects →"
+    "text": "We’re finalizing our current team roster and updating this page. Photos and introductions are coming soon!\nIn the meantime, meet the people featured on our previous team page or explore our original lab website."
   },
   {
-    "objectID": "resources.html#our-open-science-projects",
-    "href": "resources.html#our-open-science-projects",
-    "title": "Resources",
+    "objectID": "team.html#meet-the-mohb-lab",
+    "href": "team.html#meet-the-mohb-lab",
+    "title": "Our Team",
     "section": "",
-    "text": "Explore public research projects, study materials, and available data and analysis code through Amanda Rebar’s Open Science Framework profile.\nBrowse our OSF projects →"
+    "text": "We’re finalizing our current team roster and updating this page. Photos and introductions are coming soon!\nIn the meantime, meet the people featured on our previous team page or explore our original lab website."
   },
   {
-    "objectID": "resources.html#tools-for-research",
-    "href": "resources.html#tools-for-research",
-    "title": "Resources",
-    "section": "Tools for Research",
-    "text": "Tools for Research\nTools for organizing research, managing and analyzing data, developing interventions, and sharing findings.\n\nEntropic Health: Adaptive Interventions\nEntropic Health provides tools for developing just-in-time adaptive interventions—personalized support that responds to people’s changing needs and circumstances.\nThe platform connects real-time surveys and contextual information with researcher-defined decision rules to help determine when and how to deliver support.\nExplore Entropic Health →\n\n\nOpen Science Framework: Research Organization and Sharing\nOSF helps researchers organize and share study materials, data, and analysis code. It also supports preregistration: documenting research questions and analysis plans before examining the results.\nExplore OSF →\n\n\nR: Data Management and Analysis\nR is a free programming language for cleaning, organizing, analyzing, and visualizing data. Saving these steps as code helps make analyses transparent, repeatable, and easier to update.\nExplore R →\n\n\nRStudio: A Workspace for Data Analysis\nRStudio provides a workspace for using R, bringing together code, data, plots, and project files. We use it to develop analysis scripts, manage research workflows, and create reports and websites with Quarto.\nGet RStudio Desktop →\n\n\nZotero: Reference and Citation Management\nZotero helps collect and organize publications, store and annotate PDFs, and share reading libraries with collaborators. It also inserts citations and generates reference lists in documents.\nExplore Zotero →"
+    "objectID": "team.html#how-we-work",
+    "href": "team.html#how-we-work",
+    "title": "Our Team",
+    "section": "How We Work",
+    "text": "How We Work\nLed by Amanda Rebar, the MoHB Lab brings together faculty, research staff, volunteers, and students at undergraduate, master’s, and doctoral levels. Our projects connect different interests and skills around a shared question: what shapes health behavior in everyday life?\n\nLearning Through Research\nStudents contribute to different stages of research, from developing studies and supporting data collection to organizing data, analyzing findings, and communicating results. Team members also take on project leadership roles as they develop their skills and interests.\n\n\nResearch With People\nWe value the expertise of the people our research is intended to support. Through collaboration and co-design, we work to make studies and interventions relevant to people’s priorities and everyday circumstances.\n\n\nDifferent Perspectives, Shared Questions\nOur team brings interests in motivation, habits, mental health, public health, and data analysis. Learning with—and from—students and collaborators is central to how we work."
   },
   {
-    "objectID": "media.html",
-    "href": "media.html",
-    "title": "Media",
+    "objectID": "team.html#connect-with-us",
+    "href": "team.html#connect-with-us",
+    "title": "Our Team",
+    "section": "Connect With Us",
+    "text": "Connect With Us\nInterested in research experience or collaboration? Email Amanda Rebar with a brief introduction and your interests. For student opportunities, please also include your CV."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Our Research",
     "section": "",
-    "text": "Our research beyond the journal pages: interviews, conversations, and stories about habits, motivation, and health."
+    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
   },
   {
-    "objectID": "media.html#making-change-stick",
-    "href": "media.html#making-change-stick",
-    "title": "Media",
-    "section": "Making change stick",
-    "text": "Making change stick\nWIRED · Video\nWhy do New Year’s resolutions fade, and what helps a change become part of everyday life? Amanda discusses habits, enjoyment, and making behavior change fit your life.\nWatch the interview →"
+    "objectID": "research.html#how-habits-formand-stick",
+    "href": "research.html#how-habits-formand-stick",
+    "title": "Our Research",
+    "section": "",
+    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
   },
   {
-    "objectID": "media.html#the-science-behind-what-we-do",
-    "href": "media.html#the-science-behind-what-we-do",
-    "title": "Media",
-    "section": "The science behind what we do",
-    "text": "The science behind what we do\nThe Crux of the Story · Podcast\nA conversation about habits, motivation, and the forces shaping everyday choices—with implications for health, communication, and behavior change.\nListen to episode 163 →"
+    "objectID": "research.html#motivation-in-everyday-life",
+    "href": "research.html#motivation-in-everyday-life",
+    "title": "Our Research",
+    "section": "Motivation in everyday life",
+    "text": "Motivation in everyday life\nMotivation changes throughout the day. Brief phone surveys help us capture people’s feelings, surroundings, and behavior as they happen. By following these patterns over time, we investigate what helps someone act on their intentions—and what gets in the way.\nExplore: Everyday surroundings, habits, and movement · Do we rely more on habits when sleepy?"
   },
   {
-    "objectID": "media.html#motivation-to-quit-changes-throughout-the-day",
-    "href": "media.html#motivation-to-quit-changes-throughout-the-day",
-    "title": "Media",
-    "section": "Motivation to quit changes throughout the day",
-    "text": "Motivation to quit changes throughout the day\nArnold School of Public Health · Research news\nOur research explores how smoking-related thoughts, confidence, and motivation shift during daily life—and what those changes could mean for more personalized support.\nRead the story →"
+    "objectID": "research.html#support-that-fits-the-person-and-the-moment",
+    "href": "research.html#support-that-fits-the-person-and-the-moment",
+    "title": "Our Research",
+    "section": "Support that fits the person and the moment",
+    "text": "Support that fits the person and the moment\nMaking a plan is one thing; following through is another. We develop and test approaches that help people put plans into practice, from consistent reminders and cues to digital support. This work informs just-in-time adaptive interventions: support that adjusts to a person’s changing needs and circumstances.\nExplore: Action plans, habits, and physical activity · Digital approaches to increasing physical activity"
   },
   {
-    "objectID": "media.html#how-much-of-everyday-life-runs-on-habit",
-    "href": "media.html#how-much-of-everyday-life-runs-on-habit",
-    "title": "Media",
-    "section": "How much of everyday life runs on habit?",
-    "text": "How much of everyday life runs on habit?\nThe Conversation, republished by USC · Commentary\nFrom checking our phones to preparing a meal, familiar situations can prompt actions with little deliberation. Amanda and colleagues explain their research on everyday habits and what it means for changing behavior.\nRead the article →"
+    "objectID": "research.html#moving-for-mental-health",
+    "href": "research.html#moving-for-mental-health",
+    "title": "Our Research",
+    "section": "Moving for mental health",
+    "text": "Moving for mental health\nWe investigate how physical activity can support mental health—and how to make being active more achievable and enjoyable. Our research examines both the benefits of movement and the everyday experiences that help people keep participating.\nExplore: Exercise, depression, and anxiety · Physical activity and mental health: More than a prescription"
   },
   {
-    "objectID": "media.html#making-exercise-a-habit",
-    "href": "media.html#making-exercise-a-habit",
-    "title": "Media",
-    "section": "Making exercise a habit",
-    "text": "Making exercise a habit\nPolar · Expert Q&A\nPractical questions about building exercise habits, keeping going, and what happens when you miss a session.\nRead the Q&A →"
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Motivation of Health Behaviors Lab",
+    "section": "",
+    "text": "We study how motivation, habits, and everyday experiences shape physical activity and other health behaviors.\nBased in the Department of Health Promotion, Education, and Behavior at the University of South Carolina’s Arnold School of Public Health."
   },
   {
-    "objectID": "media.html#media-inquiries",
-    "href": "media.html#media-inquiries",
-    "title": "Media",
-    "section": "Media inquiries",
-    "text": "Media inquiries\nInterested in discussing habits, motivation, or health behavior change?\nEmail Amanda Rebar."
+    "objectID": "index.html#our-research",
+    "href": "index.html#our-research",
+    "title": "Motivation of Health Behaviors Lab",
+    "section": "Our Research",
+    "text": "Our Research\nWhy do we follow through on some plans while others slip away? We study how motivation, habits, feelings, and everyday surroundings shape behaviors such as physical activity, smoking, hydration, food and drink consumption, and screen time.\nUsing brief phone surveys throughout the day—called ecological momentary assessment (EMA)—we explore how motivation and behavior change from moment to moment. We use these insights to develop and test ways to build helpful habits and support behavior change, including just-in-time adaptive interventions that offer personalized support when it’s most needed.\nWe also collaborate and consult on study design, EMA, analysis of changes over time, and behavior change interventions—helping teams turn research questions into practical studies and meaningful findings."
+  },
+  {
+    "objectID": "index.html#our-team",
+    "href": "index.html#our-team",
+    "title": "Motivation of Health Behaviors Lab",
+    "section": "Our Team",
+    "text": "Our Team\nInterested in learning more, joining the lab or collaborating? Contact Amanda Rebar."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   },
   {
     "objectID": "current-projects.html",
@@ -133,66 +154,73 @@
     "text": "Quick Reactions, Enjoyment, and the Motivation to Move\nOur motivation to be active involves more than deliberate plans. Quick, automatic reactions and expectations about how enjoyable activity will feel may also play a role.\nWe’re using brief reaction-time tasks, called implicit association tests, alongside surveys throughout the day to explore how these processes relate to momentary motivation for physical activity.\nCollaborator: Genevieve Dunton at the University of Southern California.\nVisit the REACH Lab →"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "media.html",
+    "href": "media.html",
+    "title": "Media",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Our research beyond the journal pages: interviews, conversations, and stories about habits, motivation, and health."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Motivation of Health Behaviors Lab",
+    "objectID": "media.html#making-change-stick",
+    "href": "media.html#making-change-stick",
+    "title": "Media",
+    "section": "Making change stick",
+    "text": "Making change stick\nWIRED · Video\nWhy do New Year’s resolutions fade, and what helps a change become part of everyday life? Amanda discusses habits, enjoyment, and making behavior change fit your life.\nWatch the interview →"
+  },
+  {
+    "objectID": "media.html#the-science-behind-what-we-do",
+    "href": "media.html#the-science-behind-what-we-do",
+    "title": "Media",
+    "section": "The science behind what we do",
+    "text": "The science behind what we do\nThe Crux of the Story · Podcast\nA conversation about habits, motivation, and the forces shaping everyday choices—with implications for health, communication, and behavior change.\nListen to episode 163 →"
+  },
+  {
+    "objectID": "media.html#motivation-to-quit-changes-throughout-the-day",
+    "href": "media.html#motivation-to-quit-changes-throughout-the-day",
+    "title": "Media",
+    "section": "Motivation to quit changes throughout the day",
+    "text": "Motivation to quit changes throughout the day\nArnold School of Public Health · Research news\nOur research explores how smoking-related thoughts, confidence, and motivation shift during daily life—and what those changes could mean for more personalized support.\nRead the story →"
+  },
+  {
+    "objectID": "media.html#how-much-of-everyday-life-runs-on-habit",
+    "href": "media.html#how-much-of-everyday-life-runs-on-habit",
+    "title": "Media",
+    "section": "How much of everyday life runs on habit?",
+    "text": "How much of everyday life runs on habit?\nThe Conversation, republished by USC · Commentary\nFrom checking our phones to preparing a meal, familiar situations can prompt actions with little deliberation. Amanda and colleagues explain their research on everyday habits and what it means for changing behavior.\nRead the article →"
+  },
+  {
+    "objectID": "media.html#making-exercise-a-habit",
+    "href": "media.html#making-exercise-a-habit",
+    "title": "Media",
+    "section": "Making exercise a habit",
+    "text": "Making exercise a habit\nPolar · Expert Q&A\nPractical questions about building exercise habits, keeping going, and what happens when you miss a session.\nRead the Q&A →"
+  },
+  {
+    "objectID": "media.html#media-inquiries",
+    "href": "media.html#media-inquiries",
+    "title": "Media",
+    "section": "Media inquiries",
+    "text": "Media inquiries\nInterested in discussing habits, motivation, or health behavior change?\nEmail Amanda Rebar."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
     "section": "",
-    "text": "We study how motivation, habits, and everyday experiences shape physical activity and other health behaviors.\nBased in the Department of Health Promotion, Education, and Behavior at the University of South Carolina’s Arnold School of Public Health."
+    "text": "Explore public research projects, study materials, and available data and analysis code through Amanda Rebar’s Open Science Framework profile.\nBrowse our OSF projects →"
   },
   {
-    "objectID": "index.html#our-research",
-    "href": "index.html#our-research",
-    "title": "Motivation of Health Behaviors Lab",
-    "section": "Our Research",
-    "text": "Our Research\nWhy do we follow through on some plans while others slip away? We study how motivation, habits, feelings, and everyday surroundings shape behaviors such as physical activity, smoking, hydration, food and drink consumption, and screen time.\nUsing brief phone surveys throughout the day—called ecological momentary assessment (EMA)—we explore how motivation and behavior change from moment to moment. We use these insights to develop and test ways to build helpful habits and support behavior change, including just-in-time adaptive interventions that offer personalized support when it’s most needed.\nWe also collaborate and consult on study design, EMA, analysis of changes over time, and behavior change interventions—helping teams turn research questions into practical studies and meaningful findings."
-  },
-  {
-    "objectID": "index.html#our-team",
-    "href": "index.html#our-team",
-    "title": "Motivation of Health Behaviors Lab",
-    "section": "Our Team",
-    "text": "Our Team\nInterested in learning more, joining the lab or collaborating? Contact Amanda Rebar."
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Our Research",
+    "objectID": "resources.html#our-open-science-projects",
+    "href": "resources.html#our-open-science-projects",
+    "title": "Resources",
     "section": "",
-    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
+    "text": "Explore public research projects, study materials, and available data and analysis code through Amanda Rebar’s Open Science Framework profile.\nBrowse our OSF projects →"
   },
   {
-    "objectID": "research.html#how-habits-formand-stick",
-    "href": "research.html#how-habits-formand-stick",
-    "title": "Our Research",
-    "section": "",
-    "text": "What makes an everyday action become something we do almost without thinking? We study how repeated experiences, familiar situations, and everyday cues help habits develop. We’re especially interested in how habits support lasting changes—and why the process differs from person to person.\nExplore: How habitual is everyday life? · Modeling physical activity habits"
-  },
-  {
-    "objectID": "research.html#motivation-in-everyday-life",
-    "href": "research.html#motivation-in-everyday-life",
-    "title": "Our Research",
-    "section": "Motivation in everyday life",
-    "text": "Motivation in everyday life\nMotivation changes throughout the day. Brief phone surveys help us capture people’s feelings, surroundings, and behavior as they happen. By following these patterns over time, we investigate what helps someone act on their intentions—and what gets in the way.\nExplore: Everyday surroundings, habits, and movement · Do we rely more on habits when sleepy?"
-  },
-  {
-    "objectID": "research.html#support-that-fits-the-person-and-the-moment",
-    "href": "research.html#support-that-fits-the-person-and-the-moment",
-    "title": "Our Research",
-    "section": "Support that fits the person and the moment",
-    "text": "Support that fits the person and the moment\nMaking a plan is one thing; following through is another. We develop and test approaches that help people put plans into practice, from consistent reminders and cues to digital support. This work informs just-in-time adaptive interventions: support that adjusts to a person’s changing needs and circumstances.\nExplore: Action plans, habits, and physical activity · Digital approaches to increasing physical activity"
-  },
-  {
-    "objectID": "research.html#moving-for-mental-health",
-    "href": "research.html#moving-for-mental-health",
-    "title": "Our Research",
-    "section": "Moving for mental health",
-    "text": "Moving for mental health\nWe investigate how physical activity can support mental health—and how to make being active more achievable and enjoyable. Our research examines both the benefits of movement and the everyday experiences that help people keep participating.\nExplore: Exercise, depression, and anxiety · Physical activity and mental health: More than a prescription"
+    "objectID": "resources.html#tools-for-research",
+    "href": "resources.html#tools-for-research",
+    "title": "Resources",
+    "section": "Tools for Research",
+    "text": "Tools for Research\nTools for organizing research, managing and analyzing data, developing interventions, and sharing findings.\n\nEntropic Health: Adaptive Interventions\nEntropic Health provides tools for developing just-in-time adaptive interventions—personalized support that responds to people’s changing needs and circumstances.\nThe platform connects real-time surveys and contextual information with researcher-defined decision rules to help determine when and how to deliver support.\nExplore Entropic Health →\n\n\nOpen Science Framework: Research Organization and Sharing\nOSF helps researchers organize and share study materials, data, and analysis code. It also supports preregistration: documenting research questions and analysis plans before examining the results.\nExplore OSF →\n\n\nR: Data Management and Analysis\nR is a free programming language for cleaning, organizing, analyzing, and visualizing data. Saving these steps as code helps make analyses transparent, repeatable, and easier to update.\nExplore R →\n\n\nRStudio: A Workspace for Data Analysis\nRStudio provides a workspace for using R, bringing together code, data, plots, and project files. We use it to develop analysis scripts, manage research workflows, and create reports and websites with Quarto.\nGet RStudio Desktop →\n\n\nZotero: Reference and Citation Management\nZotero helps collect and organize publications, store and annotate PDFs, and share reading libraries with collaborators. It also inserts citations and generates reference lists in documents.\nExplore Zotero →"
   }
 ]
