@@ -1,5 +1,5 @@
 ---
-title: "Understanding what moves us."
+title: "Motivation of Health Behaviors Lab"
 toc: false
 ---
 
