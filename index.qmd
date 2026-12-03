@@ -11,9 +11,9 @@ Based in the [Department of Health Promotion, Education, and Behavior](https://s
 
 ## [Our Research](research.qmd)
 
-Why is it sometimes easy to go for a walk—and other times hard to get out the door? We study how motivation, habits, feelings, and everyday surroundings shape health behaviors, especially physical activity.
+Why do we follow through on some plans while others slip away? We study how motivation, habits, feelings, and everyday surroundings shape behaviors such as physical activity, smoking, hydration, food and drink consumption, and screen time.
 
-Using brief phone surveys throughout the day—called ecological momentary assessment (EMA)—we explore how motivation and behavior change from moment to moment. We use these insights to develop and test ways to build lasting habits, including just-in-time adaptive interventions that tailor support to when and where someone needs it.
+Using brief phone surveys throughout the day—called ecological momentary assessment (EMA)—we explore how motivation and behavior change from moment to moment. We use these insights to develop and test ways to build helpful habits and support behavior change, including just-in-time adaptive interventions that offer personalized support when it’s most needed.
 
 We also collaborate and consult on study design, EMA, analysis of changes over time, and behavior change interventions—helping teams turn research questions into practical studies and meaningful findings.
 
