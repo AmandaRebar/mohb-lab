@@ -1,0 +1,146 @@
+<div class="side-circles">
+  <img src="images/circle-1.jpg"
+       alt="Research colleagues together in an office">
+  <img src="images/circle-2.jpg"
+       alt="Whiteboard of a theory advancement decision guide">
+  <img src="images/circle-3.jpg"
+       alt="Wooden habit sign with an arrow pointing right">
+</div>
+
+<div class="right-updates">
+
+  <!-- PSE card -->
+  <div class="pse-card" role="complementary"
+       aria-label="Psychology of Sport and Exercise">
+
+    <span class="pse-label">JOURNAL SPOTLIGHT</span>
+
+    <h2>Psychology of Sport and Exercise</h2>
+
+    <p class="pse-editor">
+      Editors-in-Chief:<br>
+      Amanda Rebar &amp; Markus Raab
+    </p>
+
+    <p>What moves people? What changes behavior?
+       And how do we know?</p>
+
+    <p>Help advance the psychology of sport, exercise,
+       and physical activity with thoughtful questions,
+       strong methods, and meaningful contributions.</p>
+
+    <p>Mechanisms and theory especially welcome.
+       Yes, I will probably ask what your findings
+       mean for the theory.</p>
+
+    <p>Have something to contribute?
+       We’d love to read it.</p>
+
+    <p>
+      <a href="https://www.sciencedirect.com/journal/psychology-of-sport-and-exercise"
+         target="_blank" rel="noopener noreferrer">
+        Explore PSE &amp; submit →
+      </a>
+    </p>
+
+    <hr>
+
+    <h3>Good science. A welcoming field.</h3>
+
+    <p>Our editorial affirms PSE’s support for
+       diversity, equity, inclusion, unity,
+       and resilience.</p>
+
+    <p>
+      <a href="https://doi.org/10.1016/j.psychsport.2025.102857"
+         target="_blank" rel="noopener noreferrer">
+        Read our editorial →
+      </a>
+    </p>
+
+  </div>
+
+  <!-- Latest publications card -->
+  <div class="pse-card latest-card" role="complementary"
+       aria-label="Latest lab publications">
+
+    <span class="pse-label">LATEST FROM THE LAB</span>
+
+    <h2>Fresh off the press</h2>
+
+    <ul id="latest-papers" aria-live="polite">
+      <li>Loading recent articles…</li>
+    </ul>
+
+    <a href="https://scholar.google.com/citations?user=XeTNcA8AAAAJ&amp;hl=en&amp;sortby=pubdate"
+       target="_blank" rel="noopener noreferrer">
+      More on Google Scholar →
+    </a>
+
+  </div>
+
+</div>
+
+<script>
+(async function () {
+  const list = document.getElementById("latest-papers");
+  if (!list) return;
+
+  function showMessage(message) {
+    const item = document.createElement("li");
+    item.textContent = message;
+    list.replaceChildren(item);
+  }
+
+  try {
+    const today = new Date().toISOString().slice(0, 10);
+    const url = new URL("https://api.openalex.org/works");
+
+    url.searchParams.set(
+      "filter",
+      "authorships.author.id:A5000029320,type:article," +
+      "to_publication_date:" + today
+    );
+    url.searchParams.set("sort", "publication_date:desc");
+    url.searchParams.set("per_page", "3");
+
+    const response = await fetch(url);
+
+    if (!response.ok) {
+      throw new Error("Could not load articles");
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.results) || !data.results.length) {
+      showMessage("Check out our recent work on Google Scholar.");
+      return;
+    }
+
+    list.replaceChildren();
+
+    for (const paper of data.results) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      const detail = document.createElement("small");
+
+      link.textContent = paper.display_name;
+      link.href = paper.doi || paper.id;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      const journal =
+        paper.primary_location?.source?.display_name;
+
+      detail.textContent = [journal, paper.publication_year]
+        .filter(Boolean)
+        .join(" · ");
+
+      item.append(link, detail);
+      list.append(item);
+    }
+  } catch {
+    showMessage("Visit Google Scholar for our latest publications.");
+  }
+})();
+</script>

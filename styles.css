@@ -1,0 +1,484 @@
+/* Colors and typography */
+body {
+  background: #F5F5F5;
+  color: #292929;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+a {
+  color: #73000A;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #500007;
+}
+
+h1, h2, h3 {
+  color: #73000A;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(32px, 3vw, 46px);
+}
+
+h2 {
+  font-size: 27px;
+  border-bottom: none;
+  margin-top: 2rem;
+}
+
+#title-block-header {
+  margin-bottom: 1.5rem;
+}
+
+/* White navigation bar */
+.navbar {
+  background: #FFFFFF !important;
+  border-bottom: 3px solid #73000A;
+  padding: 12px 24px;
+}
+
+.navbar-logo {
+  max-height: 75px;
+  width: auto;
+}
+
+.navbar .navbar-nav .nav-link {
+  color: #292929 !important;
+  font-size: 20px;
+  font-weight: 600;
+  padding: 10px 12px;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+  color: #73000A !important;
+}
+
+/* Comfortable page width */
+#quarto-content {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+main.content {
+  max-width: 900px;
+}
+
+/* Circular images: flow below content on smaller screens */
+.side-circles {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px 20px;
+}
+
+.side-circles img {
+  box-sizing: border-box;
+  display: block;
+  width: 210px;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid;
+  background: white;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 10%);
+}
+
+.side-circles img:nth-child(1) {
+  border-color: #990000;
+}
+
+.side-circles img:nth-child(2) {
+  border-color: #000000;
+}
+
+.side-circles img:nth-child(3) {
+  border-color: #FFFFFF;
+}
+
+/* Balanced desktop layout */
+@media (min-width: 1400px) and (min-height: 800px) {
+  .navbar .navbar-nav.me-auto {
+    flex: 1;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* Smaller arc, with room around each image */
+  .side-circles {
+    --circle-size: min(280px, 28vh);
+    position: fixed;
+    top: 155px;
+    bottom: 30px;
+    left: 40px;
+    width: 350px;
+    display: block;
+    padding: 0;
+    z-index: 5;
+  }
+
+  .side-circles img {
+    position: absolute;
+    width: var(--circle-size);
+    height: var(--circle-size);
+  }
+
+  .side-circles img:nth-child(1) {
+    top: 0;
+    left: 0;
+  }
+
+  .side-circles img:nth-child(2) {
+    top: calc(50% - var(--circle-size) / 2);
+    right: 0;
+  }
+
+  .side-circles img:nth-child(3) {
+    bottom: 0;
+    left: 0;
+  }
+
+  /* Bring the text closer to the images */
+  #quarto-content {
+    display: block;
+    width: calc(100% - 440px);
+    max-width: 1100px;
+    margin-left: 400px;
+    margin-right: auto;
+    padding: 48px 40px 70px;
+  }
+
+  main.content {
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* Compact header on mobile */
+@media (max-width: 991px) {
+  .navbar {
+    padding: 10px 16px;
+  }
+
+  .navbar-logo {
+    max-height: 60px;
+  }
+
+  .navbar .navbar-nav .nav-link {
+    font-size: 18px;
+    padding: 8px 12px;
+  }
+}
+.pse-card {
+  box-sizing: border-box;
+  max-width: 320px;
+  margin: 32px auto;
+  padding: 24px;
+  background: white;
+  border: 1px solid #E2E2E2;
+  border-top: 4px solid #73000A;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 6%);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.pse-label {
+  color: #676156;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pse-card h2 {
+  margin: 12px 0;
+  font-size: 23px;
+}
+
+.pse-editor {
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Right-hand sidebar */
+.right-updates {
+  box-sizing: border-box;
+  width: calc(100% - 32px);
+  max-width: 360px;
+  margin: 32px auto;
+}
+
+/* Individual cards */
+.pse-card {
+  box-sizing: border-box;
+  position: static;
+  width: 100%;
+  max-width: none;
+  margin: 0 0 24px;
+  padding: 26px;
+  background: #FFFFFF;
+  border: 1px solid #E2E2E2;
+  border-top: 4px solid #73000A;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 6%);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.pse-label {
+  color: #676156;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pse-card h2 {
+  margin: 12px 0;
+  font-size: 24px;
+}
+
+.pse-editor {
+  font-size: 14px;
+  color: #555555;
+}
+
+.pse-card a {
+  font-weight: 700;
+}
+
+/* Latest publications */
+.latest-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.latest-card li {
+  padding: 14px 0;
+  border-bottom: 1px solid #E8E8E8;
+}
+
+.latest-card li a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.latest-card small {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #666666;
+}
+
+/* Wider sidebar on large screens */
+@media (min-width: 1800px) and (min-height: 800px) {
+  .right-updates {
+    position: fixed;
+    top: 150px;
+    bottom: 24px;
+    right: 24px;
+    width: 360px;
+    max-width: none;
+    margin: 0;
+    overflow-y: auto;
+  }
+
+  /* Reserve space for both sidebars */
+  #quarto-content {
+    box-sizing: border-box;
+    width: calc(100% - 820px);
+    max-width: 1100px;
+    margin-left: 400px;
+    margin-right: 420px;
+  }
+}
+/* Two separate cards */
+.right-updates {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.right-updates > .pse-card {
+  min-width: 0;
+  margin: 0;
+}
+
+/* Side by side below the content */
+@media (min-width: 800px) {
+  .right-updates {
+    width: calc(100% - 48px);
+    max-width: 900px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+/* Side by side on the right of wide screens */
+@media (min-width: 1800px) and (min-height: 800px) {
+  .right-updates {
+    width: 600px;
+    max-width: none;
+    right: 24px;
+  }
+
+  #quarto-content {
+    width: calc(100% - 1060px);
+    margin-left: 400px;
+    margin-right: 660px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+.right-updates {
+  align-items: stretch;
+}
+
+.right-updates > .pse-card {
+  height: 100%;
+}
+
+.pse-card h3 {
+  font-size: 20px;
+  margin-top: 24px;
+}
+/* Keep navigation labels on one line */
+.navbar .navbar-nav .nav-link {
+  white-space: nowrap;
+}
+
+/* Constrain logo width */
+.navbar-brand-container {
+  flex-shrink: 0;
+  max-width: 280px;
+}
+
+.navbar-logo {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* More compact navigation on medium screens */
+@media (min-width: 1400px) and (max-width: 1799px) {
+  .navbar .navbar-nav .nav-link {
+    font-size: 16px;
+    padding: 10px 8px;
+  }
+
+  .navbar .navbar-nav {
+    gap: 0;
+  }
+
+  .navbar-brand-container {
+    max-width: 230px;
+  }
+
+  .navbar img[alt="Amanda Rebar faculty profile"] {
+    width: 48px !important;
+    height: 48px !important;
+  }
+}
+
+/* Expanded mobile menu */
+@media (max-width: 1399px) {
+  .navbar .navbar-nav {
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .navbar .navbar-nav .nav-link {
+    font-size: 18px;
+    padding: 10px 12px;
+  }
+
+  .navbar-brand-container {
+    max-width: min(250px, 65vw);
+  }
+}
+/* Compact navigation on smaller screens */
+@media (max-width: 1399px) {
+
+  /* Logo left, menu button toward the right */
+  .navbar .navbar-brand-container {
+    margin-right: auto;
+    max-width: min(260px, 65vw);
+  }
+
+  .navbar .navbar-toggler {
+    margin-left: auto;
+    border: none;
+    border-radius: 6px;
+    padding: 8px;
+  }
+
+  .navbar .navbar-toggler:focus {
+    box-shadow: none;
+  }
+
+  .navbar .navbar-toggler:focus-visible {
+    outline: 2px solid #73000A;
+    outline-offset: 3px;
+  }
+
+  /* Keep the open menu compact */
+  .navbar .navbar-collapse {
+    padding-top: 16px;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+
+  /* Page links in two columns */
+  .navbar .navbar-collapse .navbar-nav.me-auto {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 16px;
+    width: 100%;
+    margin: 0 !important;
+    align-items: start;
+  }
+
+  .navbar .navbar-nav .nav-link {
+    font-size: 17px;
+    line-height: 1.4;
+    padding: 10px 12px;
+    white-space: normal;
+    border-radius: 6px;
+  }
+
+  .navbar .navbar-nav .nav-link:hover {
+    background: #F5F5F5;
+  }
+
+  /* Headshot and social icons in one row */
+  .navbar .navbar-collapse .navbar-nav.ms-auto {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin: 16px 0 0 !important;
+    padding-top: 12px;
+    border-top: 1px solid #E5E5E5;
+  }
+
+  .navbar img[alt="Amanda Rebar faculty profile"] {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  .navbar .navbar-nav.ms-auto .nav-link {
+    padding: 6px;
+  }
+}

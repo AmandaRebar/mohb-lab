@@ -1,0 +1,20 @@
+---
+title: "Understanding what moves us."
+toc: false
+---
+
+We study how motivation, habits, and everyday experiences
+shape physical activity and other health behaviors.
+
+Based in the [Department of Health Promotion, Education, and Behavior](https://sc.edu/study/colleges_schools/public_health/departments/hpeb/){target="_blank"} at the [University of South Carolina](https://sc.edu/){target="_blank"}’s [Arnold School of Public Health](https://sc.edu/study/colleges_schools/public_health/){target="_blank"}.
+
+
+## [Our Research](research.qmd)
+
+We investigate why people engage in health behaviors
+and how to support lasting change in daily life.
+
+
+## [Our Team](team.qmd)
+Interested in learning more, joining the lab or collaborating?
+Contact [Amanda Rebar](mailto:arebar@mailbox.sc.edu).

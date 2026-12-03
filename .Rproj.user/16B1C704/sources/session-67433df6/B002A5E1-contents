@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Motivation of Health Behavior Lab"
+  favicon: images/favicon.png
+  navbar:
+    title: false
+    logo: images/lab_logo.png
+    collapse: true
+    collapse-below: xxl
+    toggle-position: right
+    left:
+      - href: index.qmd
+        text: Home
+      - href: team.qmd
+        text: Our Team
+      - href: research.qmd
+        text: Our Research
+      - href: publications.qmd
+        text: Publications
+      - href: media.qmd
+        text: Media
+      - href: resources.qmd
+        text: Resources
+    right:
+      - href: https://sc.edu/study/colleges_schools/public_health/faculty-staff/rebar_amanda.php
+        target: _blank
+        text: '<img src="images/rebar_amanda_headshot.png" alt="Amanda Rebar faculty profile" width="72" height="72" style="width:72px; height:72px; object-fit:cover; object-position:center 40%; border-radius:50%; border:2px solid #73000A;">'
+
+      - icon: linkedin
+        aria-label: Amanda Rebar on LinkedIn
+        href: https://www.linkedin.com/in/amanda-rebar-71010353
+        target: _blank
+
+      - icon: mortarboard-fill
+        aria-label: Amanda Rebar on Google Scholar
+        href: "https://scholar.google.com/citations?user=XeTNcA8AAAAJ&hl=en"
+        target: _blank
+
+      - icon: envelope-fill
+        aria-label: Email Amanda Rebar
+        href: mailto:arebar@mailbox.sc.edu
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    include-after-body: circles.html
+
+editor: visual
